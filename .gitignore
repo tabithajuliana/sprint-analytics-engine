@@ -1,0 +1,18 @@
+venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
+
+# All data files -- never commit real sprint data
+data/
+!data/sample_sprint_data.json
+
+# Trained ML models
+*.pkl
+
+# Generated reports
+*.docx
+
+# Mac junk
+.DS_Store
